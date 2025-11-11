@@ -1,0 +1,10 @@
+C:\Users\creep\source\repos\proyectVeterinaria\x64\Debug\clasesVeterinaria.pdb
+C:\Users\creep\source\repos\proyectVeterinaria\proyectV.ebe4c25e\x64\Debug\proyectVeterinaria.vcxproj.AssemblyReference.cache
+C:\Users\creep\source\repos\proyectVeterinaria\proyectV.ebe4c25e\x64\Debug\proyectVeterinaria.Form1.resources
+C:\Users\creep\source\repos\proyectVeterinaria\proyectV.ebe4c25e\x64\Debug\proyectVeterinaria.vcxproj.GenerateResource.cache
+C:\Users\creep\source\repos\proyectVeterinaria\proyectV.ebe4c25e\x64\Debug\proyectV.CA768601.Up2Date
+C:\LabSIS204\proyectVeterinaria\x64\Debug\clasesVeterinaria.pdb
+C:\LabSIS204\proyectVeterinaria\proyectV.ebe4c25e\x64\Debug\proyectVeterinaria.vcxproj.AssemblyReference.cache
+C:\LabSIS204\proyectVeterinaria\proyectV.ebe4c25e\x64\Debug\proyectVeterinaria.Form1.resources
+C:\LabSIS204\proyectVeterinaria\proyectV.ebe4c25e\x64\Debug\proyectVeterinaria.vcxproj.GenerateResource.cache
+C:\LabSIS204\proyectVeterinaria\proyectV.ebe4c25e\x64\Debug\proyectV.CA768601.Up2Date
